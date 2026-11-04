@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apex Legends シーズン30 武器DPS・TTK表</title>
+<title>Apex Legends シーズン31 武器DPS・TTK表</title>
 <style>
   :root {
     --bg: #0f1419;
@@ -167,8 +167,8 @@
 </head>
 <body>
 
-<h1>Apex Legends シーズン30 武器DPS・TTK表</h1>
-<p class="sub">胴体ダメージ基準・理論値（全弾命中想定） / 2026年9月時点</p>
+<h1>Apex Legends シーズン31 武器DPS・TTK表</h1>
+<p class="sub">胴体ダメージ基準・理論値（全弾命中想定） / 2026年11月時点</p>
 
 <div class="legend">
   <strong>使い方：</strong><br>
@@ -247,7 +247,7 @@
 </div>
 
 <div class="footer">
-  ※ ラピッドスナイパーストック：G7 246→295 / ロングボウ 78→94 / トリプルテイク 90→108 / トリプルテイク（腰撃ち）108→130 / センチネル 31→39（増幅37→46） / チャージライフル 44→54<br>
+  ※ ラピッドスナイパーストック：G7 246→271 / ロングボウ 78→86 / トリプルテイク 90→99 / トリプルテイク（腰撃ち）108→119 / センチネル 31→39（増幅37→46） / チャージライフル 44→54<br>
   ※ ショットガンボルトはセレクトで切り替え（デフォルト紫） / ディヴォーションは最大回転時のみ表示<br>
   ※ 理論値のためマガジン減少・命中率は考慮していません<br><br>
   <strong>非公式のファンメイドツールです。</strong><br>
@@ -259,26 +259,25 @@
 
 <script>
 const weapons = [
-  { name: "プラウラー（オート）", type: "SMG", ammo: "ヘビー", dmg: "17", dmgNum: 17, rpm: "795", rpmNum: 795, dps: "225.2", dpsNum: 225.2, ttk: [0.60,0.75,0.83,0.98], delayTtk: null, note: "セレクトファイア後" },
-  { name: "プラウラー（バースト）", type: "SMG", ammo: "ヘビー", dmg: "16", dmgNum: 16, rpm: "705", rpmNum: 705, dps: "188.0", dpsNum: 188.0, ttk: [0.77,0.85,1.02,1.19], delayTtk: null, note: "バースト" },
+  { name: "プラウラー", type: "SMG", ammo: "ヘビー", dmg: "16", dmgNum: 16, rpm: "705", rpmNum: 705, dps: "188.0", dpsNum: 188.0, ttk: [0.77,0.85,1.02,1.19], delayTtk: null, note: "バースト" },
   { name: "ハボック", type: "AR", ammo: "エネルギー", dmg: "20", dmgNum: 20, rpm: "672", rpmNum: 672, dps: "224.0", dpsNum: 224.0, ttk: [0.63,0.71,0.80,0.98], delayTtk: [1.05,1.13,1.22,1.40], note: "チャージ約0.42秒" },
   { name: "C.A.R.", type: "SMG", ammo: "ヘビー", dmg: "14", dmgNum: 14, rpm: "930", rpmNum: 930, dps: "217.0", dpsNum: 217.0, ttk: [0.65,0.77,0.90,1.03], delayTtk: null, note: "" },
   { name: "オルタネーター（ダブルタップ）", type: "SMG", ammo: "ライト", dmg: "28 (14×2)", dmgNum: 28, rpm: "465", rpmNum: 465, dps: "217.0", dpsNum: 217.0, ttk: [0.65,0.77,0.90,1.03], delayTtk: null, note: "" },
   { name: "R-99", type: "SMG", ammo: "ライト", dmg: "12", dmgNum: 12, rpm: "1080", rpmNum: 1080, dps: "216.0", dpsNum: 216.0, ttk: [0.67,0.78,0.89,1.00], delayTtk: null, note: "基本マガ18発注意" },
   { name: "ディヴォーション", type: "LMG", ammo: "エネルギー", dmg: "16", dmgNum: 16, rpm: "300〜900", rpmNum: 900, dps: "80〜240", dpsNum: 240, ttk: [0.60,0.67,0.80,0.93], delayTtk: null, note: "最大回転時のみ" },
-  { name: "L-STAR", type: "LMG", ammo: "ケアパケ", dmg: "20", dmgNum: 20, rpm: "600", rpmNum: 600, dps: "200.0", dpsNum: 200.0, ttk: [0.70,0.80,0.90,1.10], delayTtk: null, note: "ケアパケ" },
+  { name: "L-STAR", type: "LMG", ammo: "エネルギー", dmg: "19", dmgNum: 19, rpm: "600", rpmNum: 600, dps: "190.0", dpsNum: 190.0, ttk: [0.70,0.90,1.00,1.10], delayTtk: null, note: "" },
   { name: "フラットライン", type: "AR", ammo: "ヘビー", dmg: "20", dmgNum: 20, rpm: "600", rpmNum: 600, dps: "200.0", dpsNum: 200.0, ttk: [0.70,0.80,0.90,1.10], delayTtk: null, note: "" },
   { name: "R-301", type: "AR", ammo: "ライト", dmg: "15", dmgNum: 15, rpm: "810", rpmNum: 810, dps: "202.5", dpsNum: 202.5, ttk: [0.67,0.82,0.96,1.04], delayTtk: null, note: "" },
   { name: "ボルト", type: "SMG", ammo: "エネルギー", dmg: "16", dmgNum: 16, rpm: "720", rpmNum: 720, dps: "192.0", dpsNum: 192.0, ttk: [0.75,0.83,1.00,1.17], delayTtk: null, note: "" },
   { name: "スピットファイア", type: "LMG", ammo: "ライト", dmg: "21", dmgNum: 21, rpm: "540", rpmNum: 540, dps: "189.0", dpsNum: 189.0, ttk: [0.78,0.89,1.00,1.11], delayTtk: null, note: "" },
   { name: "オルタネーター", type: "SMG", ammo: "ライト", dmg: "18", dmgNum: 18, rpm: "600", rpmNum: 600, dps: "180.0", dpsNum: 180.0, ttk: [0.80,0.90,1.10,1.20], delayTtk: null, note: "" },
   { name: "RE-45（バースト）", type: "ピストル", ammo: "エネルギー", dmg: "16", dmgNum: 16, rpm: "720", rpmNum: 720, dps: "192.0", dpsNum: 192.0, ttk: [0.75,0.83,1.00,1.17], delayTtk: [1.17,1.25,1.42,1.59], note: "バースト +0.42s" },
-  { name: "ヘムロック", type: "AR", ammo: "ヘビー", dmg: "21", dmgNum: 21, rpm: "462", rpmNum: 462, dps: "161.7", dpsNum: 161.7, ttk: [0.91,1.04,1.17,1.30], delayTtk: null, note: "" },
+  { name: "ヘムロック", type: "AR", ammo: "ヘビー", dmg: "21", dmgNum: 21, rpm: "475.2", rpmNum: 475.2, dps: "166.3", dpsNum: 166.3, ttk: [0.88,1.01,1.14,1.26], delayTtk: null, note: "バースト" },
   { name: "ネメシス", type: "AR", ammo: "エネルギー", dmg: "17", dmgNum: 17, rpm: "555〜597", rpmNum: 576, dps: "157〜169", dpsNum: 163, ttk: [0.83,1.05,1.15,1.36], delayTtk: null, note: "チャージ状態で変動" },
 
   { name: "G7スカウト", type: "マークスマン", ammo: "ライト", dmg: "33", dmgNum: 33,
     rpm: "246", rpmNum: 246, dps: "135.3", dpsNum: 135.3, ttk: [0.98,1.22,1.46,1.46],
-    stock: { rpm: "295", rpmNum: 295, dps: "162.3", dpsNum: 162.3, ttk: [0.81,1.02,1.22,1.22] },
+    stock: { rpm: "271", rpmNum: 271, dps: "149.1", dpsNum: 149.1, ttk: [0.89,1.11,1.33,1.33] },
     delayTtk: null, note: "" },
 
   { name: "EVA-8", type: "SG", ammo: "ショットガン", dmg: "56", dmgNum: 56, isSG: true,
@@ -289,15 +288,16 @@ const weapons = [
       purple: { rpm: "202", rpmNum: 202, dps: "188.5", dpsNum: 188.5, ttk: [0.59,0.89,0.89,1.19] }
     }, note: "" },
 
-  { name: "EVA-8（ダブルタップ）", type: "SG", ammo: "ショットガン", dmg: "112 (7×16)", dmgNum: 112, isSG: true,
+  { name: "EVA-8（ディスラプター）", type: "SG", ammo: "ショットガン", dmg: "64 (アーマー)", dmgNum: 64, isSG: true,
     bolts: {
-      none:   { rpm: "75", rpmNum: 75, dps: "140.0", dpsNum: 140.0, ttk: [0.80,0.80,0.80,1.60] },
-      white:  { rpm: "78", rpmNum: 78, dps: "145.6", dpsNum: 145.6, ttk: [0.77,0.77,0.77,1.54] },
-      blue:   { rpm: "81", rpmNum: 81, dps: "151.2", dpsNum: 151.2, ttk: [0.74,0.74,0.74,1.48] },
-      purple: { rpm: "84", rpmNum: 84, dps: "156.8", dpsNum: 156.8, ttk: [0.71,0.71,0.71,1.43] }
-    }, note: "ダブルタップ" },
+      none:   { rpm: "168", rpmNum: 168, dps: "179.2", dpsNum: 179.2, ttk: [0.71,0.71,1.07,1.07] },
+      white:  { rpm: "181", rpmNum: 181, dps: "193.1", dpsNum: 193.1, ttk: [0.66,0.66,0.99,0.99] },
+      blue:   { rpm: "193", rpmNum: 193, dps: "205.9", dpsNum: 205.9, ttk: [0.62,0.62,0.93,0.93] },
+      purple: { rpm: "202", rpmNum: 202, dps: "215.5", dpsNum: 215.5, ttk: [0.59,0.59,0.89,0.89] }
+    }, note: "アーマー特効・盾残量が64未満で減衰あり" },
 
-  { name: "ウィングマン", type: "ピストル", ammo: "スナイパー", dmg: "50", dmgNum: 50, rpm: "168", rpmNum: 168, dps: "140.0", dpsNum: 140.0, ttk: [0.71,1.07,1.07,1.43], delayTtk: null, note: "" },
+  { name: "ウィングマン", type: "ピストル", ammo: "ヘビー", dmg: "45", dmgNum: 45, rpm: "168", rpmNum: 168, dps: "126.0", dpsNum: 126.0, ttk: [1.07,1.07,1.43,1.43], delayTtk: null, note: "" },
+  { name: "ウィングマン（アキンボ）", type: "ピストル", ammo: "ヘビー", dmg: "45", dmgNum: 45, rpm: "170", rpmNum: 170, dps: "127.5", dpsNum: 127.5, ttk: [1.06,1.06,1.41,1.41], delayTtk: null, note: "アキンボ" },
   { name: "30-30リピーター", type: "マークスマン", ammo: "ケアパケ", dmg: "51", dmgNum: 51, rpm: "139", rpmNum: 139, dps: "118.2", dpsNum: 118.2, ttk: [0.86,1.30,1.30,1.73], delayTtk: null, note: "ケアパケ・ADSチャージ0.25s" },
 
   { name: "マスティフ", type: "SG", ammo: "ショットガン", dmg: "95", dmgNum: 95, isSG: true,
@@ -308,28 +308,15 @@ const weapons = [
       purple: { rpm: "79", rpmNum: 79, dps: "125.0", dpsNum: 125.0, ttk: [0.76,0.76,1.52,1.52] }
     }, note: "" },
 
-  { name: "モザンビーク", type: "SG", ammo: "ショットガン", dmg: "51", dmgNum: 51, isSG: true,
-    bolts: {
-      none:   { rpm: "168", rpmNum: 168, dps: "142.8", dpsNum: 142.8, ttk: [0.71,1.07,1.07,1.43] },
-      white:  { rpm: "176", rpmNum: 176, dps: "149.5", dpsNum: 149.5, ttk: [0.68,1.02,1.02,1.36] },
-      blue:   { rpm: "183", rpmNum: 183, dps: "155.5", dpsNum: 155.5, ttk: [0.66,0.98,0.98,1.31] },
-      purple: { rpm: "190", rpmNum: 190, dps: "161.5", dpsNum: 161.5, ttk: [0.63,0.95,0.95,1.26] }
-    }, note: "" },
-
-  { name: "モザンビーク（アキンボ）", type: "SG", ammo: "ショットガン", dmg: "51", dmgNum: 51, isSG: true,
-    bolts: {
-      none:   { rpm: "186", rpmNum: 186, dps: "158.1", dpsNum: 158.1, ttk: [0.65,0.97,0.97,1.29] },
-      white:  { rpm: "195", rpmNum: 195, dps: "165.7", dpsNum: 165.7, ttk: [0.62,0.92,0.92,1.23] },
-      blue:   { rpm: "203", rpmNum: 203, dps: "172.5", dpsNum: 172.5, ttk: [0.59,0.89,0.89,1.18] },
-      purple: { rpm: "210", rpmNum: 210, dps: "178.5", dpsNum: 178.5, ttk: [0.57,0.86,0.86,1.14] }
-    }, note: "アキンボ" },
+  { name: "モザンビーク", type: "SG", ammo: "ケアパケ", dmg: "54 (18×3)", dmgNum: 54, rpm: "190", rpmNum: 190, dps: "171.0", dpsNum: 171.0, ttk: [0.63,0.95,0.95,1.26], delayTtk: null, note: "ケアパケ" },
+  { name: "モザンビーク（アキンボ）", type: "SG", ammo: "ケアパケ", dmg: "54 (18×3)", dmgNum: 54, rpm: "210", rpmNum: 210, dps: "189.0", dpsNum: 189.0, ttk: [0.57,0.86,0.86,1.14], delayTtk: null, note: "ケアパケ・アキンボ" },
 
   { name: "ピースキーパー", type: "SG", ammo: "ショットガン", dmg: "99", dmgNum: 99, isSG: true,
     bolts: {
-      none:   { rpm: "44", rpmNum: 44, dps: "72.5", dpsNum: 72.5, ttk: [1.36,1.36,2.73,2.73] },
-      white:  { rpm: "47", rpmNum: 47, dps: "77.5", dpsNum: 77.5, ttk: [1.28,1.28,2.55,2.55] },
-      blue:   { rpm: "50", rpmNum: 50, dps: "82.4", dpsNum: 82.4, ttk: [1.20,1.20,2.40,2.40] },
-      purple: { rpm: "51", rpmNum: 51, dps: "84.1", dpsNum: 84.1, ttk: [1.18,1.18,2.35,2.35] }
+      none:   { rpm: "46", rpmNum: 46, dps: "75.9", dpsNum: 75.9, ttk: [1.30,1.30,2.61,2.61] },
+      white:  { rpm: "50", rpmNum: 50, dps: "82.5", dpsNum: 82.5, ttk: [1.20,1.20,2.40,2.40] },
+      blue:   { rpm: "53", rpmNum: 53, dps: "87.5", dpsNum: 87.5, ttk: [1.13,1.13,2.26,2.26] },
+      purple: { rpm: "55", rpmNum: 55, dps: "90.8", dpsNum: 90.8, ttk: [1.09,1.09,2.18,2.18] }
     }, note: "" },
 
   { name: "P2020", type: "ピストル", ammo: "ライト", dmg: "24", dmgNum: 24, rpm: "420", rpmNum: 420, dps: "168.0", dpsNum: 168.0, ttk: [0.86,1.00,1.14,1.29], delayTtk: null, note: "" },
@@ -339,17 +326,17 @@ const weapons = [
 
   { name: "トリプルテイク", type: "マークスマン", ammo: "エネルギー", dmg: "66", dmgNum: 66,
     rpm: "90", rpmNum: 90, dps: "99.0", dpsNum: 99.0, ttk: [1.33,1.33,2.00,2.00],
-    stock: { rpm: "108", rpmNum: 108, dps: "118.8", dpsNum: 118.8, ttk: [1.11,1.11,1.67,1.67] },
+    stock: { rpm: "99", rpmNum: 99, dps: "108.9", dpsNum: 108.9, ttk: [1.21,1.21,1.82,1.82] },
     delayTtk: null, note: "" },
 
   { name: "トリプルテイク（腰撃ち）", type: "マークスマン", ammo: "エネルギー", dmg: "66", dmgNum: 66,
     rpm: "108", rpmNum: 108, dps: "118.8", dpsNum: 118.8, ttk: [1.11,1.11,1.67,1.67],
-    stock: { rpm: "130", rpmNum: 130, dps: "143.0", dpsNum: 143.0, ttk: [0.92,0.92,1.38,1.38] },
+    stock: { rpm: "119", rpmNum: 119, dps: "130.9", dpsNum: 130.9, ttk: [1.01,1.01,1.51,1.51] },
     delayTtk: null, note: "腰撃ち" },
 
   { name: "ロングボウ", type: "スナイパー", ammo: "スナイパー", dmg: "60", dmgNum: 60,
     rpm: "78", rpmNum: 78, dps: "78.0", dpsNum: 78.0, ttk: [1.54,1.54,2.31,2.31],
-    stock: { rpm: "94", rpmNum: 94, dps: "94.0", dpsNum: 94.0, ttk: [1.28,1.28,1.91,1.91] },
+    stock: { rpm: "86", rpmNum: 86, dps: "86.0", dpsNum: 86.0, ttk: [1.40,1.40,2.09,2.09] },
     delayTtk: null, note: "" },
 
   { name: "クレーバー", type: "スナイパー", ammo: "ケアパケ", dmg: "150", dmgNum: 150, rpm: "25", rpmNum: 25, dps: "62.5", dpsNum: 62.5, ttk: [0.00,2.40,2.40,2.40], delayTtk: null, note: "ケアパケ" },
