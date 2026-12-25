@@ -1,5 +1,5 @@
 
-# Apex Legends 武器 DPS・TTK 表（シーズン30）
+# Apex Legends 武器 DPS・TTK 表
 
 非公式のファンメイドツールです。  
 胴体ダメージ基準の理論値（全弾命中想定）で DPS と TTK を比較できます。
